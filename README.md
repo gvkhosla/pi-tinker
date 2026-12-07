@@ -20,14 +20,14 @@ Or from git:
 pi install git:github.com/gvkhosla/pi-tinker
 ```
 
-Set your Tinker API key and open Pi:
+Open Pi in an empty directory so the demo files are easy to find. No Tinker API key is needed:
 
 ```bash
-export TINKER_API_KEY="your-api-key"
+mkdir pi-tinker-demo && cd pi-tinker-demo
 pi
 ```
 
-Try the free local demo:
+Inside Pi, run:
 
 ```text
 /tinker demo
@@ -53,7 +53,7 @@ train_sft.py
 eval.py
 ```
 
-Then run a two-step smoke test:
+To move from local preparation to a two-step smoke test, follow the [smoke run setup](docs/demo.md#continue-to-a-real-smoke-run) and start Pi with `TINKER_API_KEY` set. This step uses the Tinker API:
 
 ```text
 /tinker improve --budget smoke --eval-reviewed --yes

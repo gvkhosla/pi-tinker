@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.0
+
+- Add experimental `pi-tinker-experience` CLI for optional Pickbrain discovery, local Pi trace import, manual curation, and train/eval export.
+- Require explicit privacy and standalone review, outcome evidence, and separate session/task groups before export.
+- Preserve source provenance; block unsupported tool trajectories, duplicate prompts, and detected secrets instead of silently exporting them.
+- Add curation documentation and seven local tests, also run in CI. No automatic uploads or training.
+
 ## 0.9.9
 
 - Install docs and doctor prefer `pi install npm:pi-tinker` / `pi-tinker-agent`.
